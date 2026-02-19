@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta http-equiv="X-Content-Security-Policy" content="default-src 'self'; script-src 'self'">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+    <link rel="icon" type="image/png" href="favicon.png">
+    <link rel="apple-touch-icon" sizes="180x180" href="apple-touch-icon.png">
+    <title>InfiniteImg</title>
+    <link rel="stylesheet" href="assets/css/style.css">
+</head>
+
+<body>
+
+    <div id="wrapper">
+        <header>
+            <menu>
+                <li><h4 style="cursor: pointer;" onclick="generate()">Generate</h4></li>
+                <li>
+                    <a href="https://github.com/Leviatan1121/infiniteImg">
+                        <h4>InfiniteImg</h4>
+                    </a>
+                </li>
+                <li style="gap: 10px;">
+                    <button class="size-button" onclick="setSize(-10)">-</button>
+                    <span id="size"></span>
+                    <!-- <input oninput="setSize(this.value)" type="number" id="size" value="100" min="10" step="10"> -->
+                    <button class="size-button" onclick="setSize(10)">+</button>
+                </li>
+            </menu>
+        </header>
+        <main>
+            <canvas id="canvas"></canvas>
+        </main>
+    </div>
+
+    <script src="assets/js/main.js"></script>
+
+</body>
+
+</html>
