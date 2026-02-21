@@ -35,6 +35,7 @@ function generate() {
 
 const size = document.getElementById('size');
 function setSize(value) {
+    if (canvasSize < 11 && value < 0) return;
     size.innerText = canvasSize + value;
     canvasSize += value;
     canvas.width = canvasSize;
